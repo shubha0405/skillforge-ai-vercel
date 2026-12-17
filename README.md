@@ -396,6 +396,41 @@ https://github.com/shubha0405/SkillForge-AI
 This project is developed for educational and professional development purposes. Add a license file if you intend to distribute or reuse the project under a specific open-source license.
 
 ---
+## 🤖 AI-Assisted Development Experience
+
+During the development of SkillForge AI, Code0 VS Code
+Extension was used as an AI-assisted development tool.
+
+It supported the development workflow through:
+- Understanding application components and project structure.
+- Assisting with API development.
+- Supporting database integration.
+- Debugging and identifying potential issues.
+- Improving code readability and maintainability.
+
+All AI-assisted implementations were reviewed and
+independently verified before integration.
+
+
+## 🧠 Code0-Assisted Development Activities
+
+During the development of SkillForge AI, Code0 VS Code Extension was used as an AI-assisted development tool to support application understanding, backend development, database integration, authentication, and debugging. The generated suggestions were reviewed, tested, and validated before being incorporated into the application.
+
+The following activities document the development workflow:
+
+| Development Activity | How Code0 Assisted | Independent Verification | Outcome |
+|---|---|---|---|
+| **1. Project Architecture & Component Development** | Assisted in understanding the MERN stack architecture, organizing frontend and backend components, and identifying the responsibilities of different modules. | Reviewed the project directory structure, component organization, API communication flow, and separation of frontend and backend responsibilities. | Established a modular project structure that supports easier development, debugging, and maintenance. |
+| **2. REST API Development** | Assisted in developing and refining Express.js API routes, handling HTTP requests, structuring API responses, and implementing error-handling logic. | Tested API endpoints, checked request and response formats, verified status codes, and examined error scenarios. | Developed backend API functionality for authentication, application features, and AI career assistance. |
+| **3. MongoDB Integration** | Assisted in understanding Mongoose schemas, defining data models, and integrating database operations with backend APIs. | Verified MongoDB connectivity, reviewed schema definitions, and checked whether application operations interacted correctly with the database. | Established persistent data storage through MongoDB and Mongoose. |
+| **4. Authentication & Authorization** | Assisted in implementing JWT-based authentication, protected routes, token handling, and authentication middleware. | Tested registration and login workflows, checked token generation and storage, and verified access to protected endpoints. | Implemented authenticated user access and protected backend resources. |
+| **5. Debugging, Refactoring & Testing** | Assisted in identifying runtime errors, analyzing implementation issues, improving code readability, and suggesting debugging approaches. | Reproduced errors, examined terminal and browser logs, retested affected functionality, and verified that fixes did not break existing workflows. | Improved application stability, code readability, and reliability during development. |
+
+### Development Approach
+
+Code0 was used as a development assistant rather than a replacement for implementation understanding. Its suggestions were evaluated against the application's requirements, and changes were reviewed and tested to ensure that the resulting implementation was understood and suitable for the project.
+
+
 
 **SkillForge AI — Connect. Learn. Build. Grow.**
 ## 📸 Application Screenshots
@@ -424,5 +459,18 @@ This project is developed for educational and professional development purposes.
 ### AI Career Assistant
 <img width="1920" height="1020" alt="Screenshot 2026-12-17 153440" src="https://github.com/user-attachments/assets/eb580b42-68ae-4625-bc33-0e71543b40b7" />
 
+## 🧪 Testing and Validation
 
+The application is validated through testing of its
+major workflows, including:
+
+- User registration and login.
+- Protected API access.
+- Database connectivity.
+- Student networking workflows.
+- Messaging functionality.
+- AI Career Assistant responses.
+- Input validation and error handling.
+
+Document the actual test results and any known limitations.
 
