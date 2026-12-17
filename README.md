@@ -398,3 +398,31 @@ This project is developed for educational and professional development purposes.
 ---
 
 **SkillForge AI — Connect. Learn. Build. Grow.**
+## 📸 Application Screenshots
+
+### Dashboard
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/0afa461e-98ec-40e1-8b26-697355f5c053" />
+
+
+### Authentication
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/fe255159-9791-4656-adf8-443da1c364e5" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-17 163442" src="https://github.com/user-attachments/assets/86dc694e-3c79-4597-97ac-41a376d466de" />
+
+
+### Student Networking
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4ff0c909-ead5-4d7c-bb59-158bc423ddf6" />
+
+
+### Messaging
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/0964cd60-0192-4270-9024-06cd64d14119" />
+
+
+### Job Opportunities
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/db8bda57-66a8-45b9-87f3-ee39c1a7246e" />
+
+
+### AI Career Assistant
+<img width="1920" height="1020" alt="Screenshot 2026-12-17 153440" src="https://github.com/user-attachments/assets/eb580b42-68ae-4625-bc33-0e71543b40b7" />
+
+
+
