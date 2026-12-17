@@ -1,3 +1,9 @@
+# SkillForge AI 🚀
+
+### AI-Powered Student Networking & Career Development Platform
+
+🌐 **Live Demo:** https://skillforge-ai-vercel-x7tc.vercel.app
+
 # SkillForge_AI
 
 A MERN career-networking platform starter for students, recruiters, working professionals, mentors and industry experts.
